@@ -1,0 +1,1749 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wonderful Medya | 2027 Yılbaşı Özel Gala & Dijital Kampanya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Cinzel', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        gold: {
+                            100: '#FFF9E6',
+                            200: '#FCE8A6',
+                            300: '#F7D060',
+                            400: '#F3B61F',
+                            500: '#D4AF37',
+                            600: '#AA8219',
+                            700: '#7D5B0B',
+                        },
+                        obsidian: '#05050a',
+                        midnight: '#0c0d18',
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-fast': 'float 3.2s ease-in-out infinite',
+                        'pulse-glow': 'pulseGlow 2.6s ease-in-out infinite',
+                        'shimmer': 'shimmer 2.8s linear infinite',
+                        'swing': 'swing 3.6s ease-in-out infinite',
+                        'strobe': 'strobe 0.9s infinite alternate',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+                            '50%': { transform: 'translateY(-16px) rotate(2deg)' },
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { opacity: '0.7', transform: 'scale(1)' },
+                            '50%': { opacity: '1', transform: 'scale(1.08)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '200% center' },
+                            '100%': { backgroundPosition: '-200% center' },
+                        },
+                        swing: {
+                            '0%, 100%': { transform: 'rotate(-7deg)' },
+                            '50%': { transform: 'rotate(7deg)' },
+                        },
+                        strobe: {
+                            '0%': { transform: 'scale(1)' },
+                            '100%': { transform: 'scale(1.04)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #05050a;
+            color: #f8fafc;
+            overflow-x: hidden;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .gold-text {
+            background: linear-gradient(120deg, #FCE8A6 0%, #D4AF37 25%, #FFF7D6 50%, #ff3b5c 70%, #AA8219 88%, #F7D060 100%);
+            background-size: 220% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer 3.5s linear infinite;
+        }
+
+        .gold-3d-2027 {
+            background: linear-gradient(180deg, #FFFDF5 0%, #FCE8A6 22%, #D4AF37 52%, #8A6212 82%, #F3B61F 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 32px rgba(212, 175, 55, 0.65)) drop-shadow(0 8px 0 rgba(120, 82, 10, 0.85));
+        }
+
+        .gold-border-glow {
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.14), inset 0 0 18px rgba(212, 175, 55, 0.06);
+        }
+
+        .gold-border-glow:hover {
+            border-color: rgba(247, 208, 96, 0.88);
+            box-shadow: 0 0 42px rgba(212, 175, 55, 0.4), inset 0 0 24px rgba(212, 175, 55, 0.16);
+        }
+
+        .glass-card {
+            background: rgba(14, 15, 28, 0.74);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, #F7D060 0%, #D4AF37 50%, #AA8219 100%);
+            color: #05050a;
+            font-weight: 800;
+            transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+            box-shadow: 0 10px 30px -5px rgba(212, 175, 55, 0.55);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 16px 38px -4px rgba(247, 208, 96, 0.8);
+        }
+
+        /* Fairy Lights (Peri Işıkları) */
+        .garland-wire {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 28px;
+            z-index: 60;
+            pointer-events: none;
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-start;
+            border-top: 2px solid rgba(212, 175, 55, 0.5);
+        }
+
+        .bulb {
+            width: 11px;
+            height: 16px;
+            border-radius: 50% 50% 50% 50% / 35% 35% 65% 65%;
+            margin-top: 2px;
+            position: relative;
+            animation: bulbBlink 1.3s infinite alternate;
+        }
+        .bulb::before {
+            content: '';
+            position: absolute;
+            top: -4px;
+            left: 3px;
+            width: 5px;
+            height: 4px;
+            background: #333;
+            border-radius: 1px;
+        }
+        .bulb:nth-child(4n+1) { background: #ff3b5c; box-shadow: 0 0 14px #ff3b5c, 0 0 26px #ff3b5c; animation-delay: 0s; }
+        .bulb:nth-child(4n+2) { background: #ffd700; box-shadow: 0 0 14px #ffd700, 0 0 26px #ffd700; animation-delay: 0.32s; }
+        .bulb:nth-child(4n+3) { background: #10b981; box-shadow: 0 0 14px #10b981, 0 0 26px #10b981; animation-delay: 0.64s; }
+        .bulb:nth-child(4n+4) { background: #38bdf8; box-shadow: 0 0 14px #38bdf8, 0 0 26px #38bdf8; animation-delay: 0.96s; }
+
+        @keyframes bulbBlink {
+            0% { opacity: 0.35; transform: scale(0.9); }
+            100% { opacity: 1; transform: scale(1.18); }
+        }
+
+        /* Beat Flash Overlay */
+        #beat-flash {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 5;
+            opacity: 0;
+            background: radial-gradient(circle at center, rgba(247, 208, 96, 0.14), rgba(255, 59, 92, 0.08), transparent 72%);
+            transition: opacity 0.08s ease-out;
+        }
+
+        /* Equalizer Bars */
+        .eq-bar {
+            width: 3.5px;
+            background: linear-gradient(to top, #ff3b5c, #D4AF37, #FFF7D6);
+            border-radius: 99px;
+            height: 4px;
+            transition: height 0.12s ease;
+        }
+        .eq-playing .eq-bar:nth-child(1) { animation: eqAnim 0.32s ease-in-out infinite alternate; }
+        .eq-playing .eq-bar:nth-child(2) { animation: eqAnim 0.24s ease-in-out infinite alternate 0.08s; }
+        .eq-playing .eq-bar:nth-child(3) { animation: eqAnim 0.38s ease-in-out infinite alternate 0.16s; }
+        .eq-playing .eq-bar:nth-child(4) { animation: eqAnim 0.28s ease-in-out infinite alternate 0.05s; }
+        .eq-playing .eq-bar:nth-child(5) { animation: eqAnim 0.35s ease-in-out infinite alternate 0.12s; }
+
+        @keyframes eqAnim {
+            0% { height: 4px; }
+            100% { height: 20px; }
+        }
+
+        .tilt-card {
+            transform-style: preserve-3d;
+            transition: transform 0.22s ease-out, box-shadow 0.3s ease;
+        }
+
+        @keyframes popIn {
+            0% { transform: translate(-50%, 30px) scale(0.8); opacity: 0; }
+            100% { transform: translate(-50%, 0) scale(1); opacity: 1; }
+        }
+        .gift-toast {
+            animation: popIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #05050a; }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(#D4AF37, #7D5B0B); border-radius: 999px; }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-obsidian">
+
+    <!-- Beat Flash Pulse -->
+    <div id="beat-flash" aria-hidden="true"></div>
+
+    <!-- Top Festive Fairy Lights -->
+    <div id="fairy-lights" class="garland-wire" aria-hidden="true"></div>
+
+    <!-- Interactive Fireworks, Snowfall & Santa Canvas -->
+    <canvas id="festive-canvas" class="fixed inset-0 pointer-events-none z-10"></canvas>
+
+    <!-- Floating Santa Click Hitbox -->
+    <button id="santa-hitbox" onclick="triggerSantaGiftDrop()" title="Noel Baba'ya Tıkla ve Hediye Kap!" aria-label="Noel Baba Sürpriz Hediyesi"
+        class="fixed z-30 cursor-pointer bg-transparent border-0 focus:outline-none group"
+        style="width: 240px; height: 95px; top: 80px; left: -300px;">
+        <span class="opacity-0 group-hover:opacity-100 transition-opacity duration-200 absolute -bottom-7 left-1/2 -translate-x-1/2 whitespace-nowrap px-3 py-1 rounded-full bg-red-600/95 text-white text-[11px] font-bold shadow-lg border border-gold-300/60">
+            🎁 Hediye İçin Tıkla!
+        </span>
+    </button>
+
+    <!-- Ambient Radial Spotlights -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-40 left-1/4 w-[650px] h-[650px] bg-gold-500/15 rounded-full blur-[150px] animate-pulse-glow"></div>
+        <div class="absolute top-1/3 -right-24 w-[520px] h-[520px] bg-red-600/15 rounded-full blur-[140px]"></div>
+        <div class="absolute bottom-0 left-1/3 w-[650px] h-[450px] bg-emerald-500/10 rounded-full blur-[140px]"></div>
+    </div>
+
+    <!-- Floating Music Player Bar (Bottom Left) -->
+    <div id="music-player-widget" class="fixed bottom-5 left-5 z-50 glass-card gold-border-glow rounded-2xl p-3.5 shadow-2xl max-w-[350px] w-[calc(100vw-2.5rem)] transition-all duration-300">
+        <div class="flex items-center justify-between gap-3">
+            <button id="music-toggle-btn" onclick="toggleMusic()" class="w-11 h-11 rounded-xl btn-gold flex items-center justify-center shrink-0 shadow-lg" aria-label="Müziği Başlat veya Durdur">
+                <svg id="play-icon" class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <svg id="pause-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+            </button>
+            <div class="min-w-0 flex-1">
+                <div class="flex items-center gap-2">
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider text-gold-300">🔥 Kopmalık Gala Beat</span>
+                    <div id="eq-bars" class="flex items-end gap-0.5 h-4">
+                        <span class="eq-bar"></span>
+                        <span class="eq-bar"></span>
+                        <span class="eq-bar"></span>
+                        <span class="eq-bar"></span>
+                        <span class="eq-bar"></span>
+                    </div>
+                </div>
+                <p id="track-title" class="text-xs font-bold text-white truncate mt-0.5">2027 New Year Bass Drop (152 BPM)</p>
+                <p id="music-status-sub" class="text-[10px] text-slate-400 truncate">Kopmalık beat için oynat'a bas 🎧</p>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+                <button onclick="switchTrack()" title="Parça Değiştir" class="p-2 rounded-lg bg-white/5 hover:bg-gold-500/20 text-gold-300 border border-white/10 transition text-xs font-bold">
+                    ⏭
+                </button>
+                <button id="beat-sync-btn" onclick="toggleBeatSync()" title="Ritimle Havai Fişek & Flaş" class="p-2 rounded-lg bg-gold-500/20 text-gold-300 border border-gold-400/40 transition text-xs font-bold">
+                    ⚡
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="fixed top-4 left-0 right-0 z-40 transition-all duration-300 px-3 sm:px-6" id="navbar">
+        <div class="max-w-7xl mx-auto rounded-2xl glass-card border border-gold-500/30 shadow-[0_10px_40px_rgba(0,0,0,0.65)] px-4 sm:px-6 h-18 py-3 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="relative w-11 h-11 rounded-xl bg-gradient-to-br from-gold-300 via-gold-500 to-gold-700 p-[1.5px] shadow-lg shadow-gold-500/30 group-hover:scale-105 transition-transform">
+                    <div class="w-full h-full bg-obsidian rounded-[10px] flex items-center justify-center">
+                        <span class="font-display font-black text-xl gold-text">W</span>
+                    </div>
+                </div>
+                <div>
+                    <span class="font-display font-bold text-lg sm:text-xl tracking-wider text-white block leading-none">WONDERFUL</span>
+                    <span class="text-[10px] font-bold tracking-[0.3em] text-gold-400 uppercase block mt-1">MEDYA • 2027 GALA</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden xl:flex items-center gap-6 text-sm font-medium text-slate-300">
+                <a href="#hakkimizda" class="hover:text-gold-300 transition-colors">Hakkımızda</a>
+                <a href="#kampanyalar" class="hover:text-gold-300 transition-colors">2027 Paketleri</a>
+                <a href="#hizmetler" class="hover:text-gold-300 transition-colors">Hizmetler</a>
+                <a href="#sans-carki" class="hover:text-gold-300 transition-colors flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
+                    Şans Çarkı
+                </a>
+                <a href="#sss" class="hover:text-gold-300 transition-colors">S.S.S.</a>
+                <a href="https://www.instagram.com/yuusufali2026?fqnt=cWg3YnM5YWhqZTF1" target="_blank" rel="noopener noreferrer" class="hover:text-pink-400 transition-colors flex items-center gap-1.5">
+                    <svg class="w-4 h-4 text-pink-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    @yuusufali2026
+                </a>
+            </nav>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center gap-2">
+                <button onclick="toggleMusic()" class="px-3 py-2 rounded-full text-xs font-bold border border-emerald-400/50 text-emerald-300 bg-emerald-500/15 hover:bg-emerald-500/25 transition-all flex items-center gap-1.5" title="Kopmalık Müziği Aç/Kapat">
+                    <span>🔥</span>
+                    <span class="hidden md:inline" id="nav-music-label">Beat Aç</span>
+                </button>
+                <button onclick="triggerSantaGiftDrop()" class="px-3 py-2 rounded-full text-xs font-bold border border-red-400/50 text-red-200 bg-red-600/20 hover:bg-red-600/35 transition-all flex items-center gap-1.5" title="Noel Baba'dan Hediye Yağdır">
+                    <span>🎅</span>
+                    <span class="hidden sm:inline">Hediye</span>
+                </button>
+                <button onclick="launchMegaShow()" class="px-3 py-2 rounded-full text-xs font-bold border border-gold-400/50 text-gold-300 hover:bg-gold-500/20 transition-all flex items-center gap-1.5" title="Havai Fişek Gösterisi">
+                    <span>🎆</span>
+                    <span class="hidden sm:inline">Fişek</span>
+                </button>
+                <a href="#iletisim" class="btn-gold px-4 py-2.5 rounded-full text-xs sm:text-sm tracking-wide">
+                    Teklif Al
+                </a>
+                <button id="mobile-menu-btn" class="xl:hidden p-2 text-gold-300 hover:text-white" aria-label="Menüyü Aç">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden xl:hidden mt-2 max-w-7xl mx-auto rounded-2xl glass-card border border-gold-500/30 px-6 py-4 space-y-3">
+            <a href="#hakkimizda" class="block py-2 text-slate-200 hover:text-gold-300 font-medium">✨ Hakkımızda</a>
+            <a href="#kampanyalar" class="block py-2 text-slate-200 hover:text-gold-300 font-medium">🎄 2027 Yılbaşı Paketleri</a>
+            <a href="#hizmetler" class="block py-2 text-slate-200 hover:text-gold-300 font-medium">🎬 Hizmetlerimiz</a>
+            <a href="#sans-carki" class="block py-2 text-gold-300 font-semibold">🎡 Yılbaşı Şans Çarkı</a>
+            <a href="#sss" class="block py-2 text-slate-200 hover:text-gold-300 font-medium">❓ Sık Sorulan Sorular</a>
+            <a href="https://www.instagram.com/yuusufali2026?fqnt=cWg3YnM5YWhqZTF1" target="_blank" rel="noopener noreferrer" class="block py-2 text-pink-400 font-semibold">📸 Instagram: @yuusufali2026</a>
+            <a href="#iletisim" class="block py-2 text-slate-200 hover:text-gold-300 font-medium">🎁 Form & Insta Gönder</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="relative z-20">
+
+        <!-- HERO SECTION -->
+        <section class="min-h-screen flex flex-col justify-center items-center text-center px-4 pt-36 pb-20 relative overflow-hidden">
+            
+            <!-- Floating Festive Ornaments -->
+            <div class="hidden md:flex flex-col items-center absolute top-24 left-10 animate-swing origin-top pointer-events-none">
+                <div class="w-[1.5px] h-16 bg-gradient-to-b from-gold-400/20 to-gold-400"></div>
+                <div class="w-12 h-12 rounded-full bg-gradient-to-br from-red-500 via-red-700 to-red-950 border border-gold-300/60 shadow-[0_0_25px_rgba(239,68,68,0.5)] flex items-center justify-center text-xl">🎄</div>
+            </div>
+            <div class="hidden md:flex flex-col items-center absolute top-24 right-12 animate-swing origin-top pointer-events-none" style="animation-delay: 1.2s;">
+                <div class="w-[1.5px] h-24 bg-gradient-to-b from-gold-400/20 to-gold-400"></div>
+                <div class="w-14 h-14 rounded-full bg-gradient-to-br from-gold-300 via-gold-500 to-gold-800 border border-white/50 shadow-[0_0_30px_rgba(212,175,55,0.6)] flex items-center justify-center text-2xl">🔔</div>
+            </div>
+
+            <!-- Festive Badge -->
+            <div class="inline-flex flex-wrap items-center justify-center gap-2.5 px-5 py-2 rounded-full glass-card border-2 border-red-500/60 shadow-[0_0_30px_rgba(239,68,68,0.3)] mb-6 animate-float">
+                <span class="text-base">🎅</span>
+                <span class="text-xs sm:text-sm font-extrabold tracking-widest uppercase text-gold-200">
+                    🎄 2027 YILBAŞI BÜYÜK GALA • %40'A VARAN YENİ YIL İNDİRİMİ 🎄
+                </span>
+                <span class="text-base">❄️</span>
+            </div>
+
+            <!-- Glowing 3D 2027 Display -->
+            <div class="relative mb-2 select-none">
+                <div class="font-display font-black text-7xl sm:text-8xl md:text-9xl tracking-widest gold-3d-2027 animate-float-fast leading-none">
+                    2027
+                </div>
+                <div class="text-xs sm:text-sm font-extrabold tracking-[0.42em] uppercase text-red-400 mt-2 drop-shadow-[0_0_12px_rgba(239,68,68,0.7)]">
+                    ★ MUTLU YILLAR WONDERFUL MEDYA ★
+                </div>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="font-display font-black text-3xl sm:text-5xl md:text-6xl max-w-5xl leading-[1.12] tracking-tight mb-6 mt-3">
+                <span class="gold-text">2027 Yılbaşı Coşkusunu</span><br>
+                Markanızın Başarısına Dönüştürün
+            </h1>
+
+            <p class="max-w-2xl text-slate-300 text-base sm:text-lg md:text-xl font-light leading-relaxed mb-9">
+                <strong class="text-white font-semibold">Wonderful Medya</strong> ile yılbaşı gecesinin enerjisini tüm 2027 yılına taşıyın! Sosyal medya prodüksiyonu, viral Reels içerikleri ve satış odaklı reklamlarla yeni yıla damga vurun.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center gap-4 mb-12">
+                <a href="#kampanyalar" class="btn-gold px-8 py-4 rounded-full text-base flex items-center gap-2.5 w-full sm:w-auto justify-center">
+                    <span>🎄 Yılbaşı Paketlerini Gör</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                    </svg>
+                </a>
+                <button onclick="toggleMusic()" class="px-7 py-4 rounded-full text-base font-extrabold glass-card border border-red-400/60 text-gold-200 hover:bg-red-600/25 transition-all flex items-center gap-2 w-full sm:w-auto justify-center shadow-[0_0_25px_rgba(239,68,68,0.28)]">
+                    <span>🔥</span>
+                    <span id="hero-music-label">Kopmalık Beat'i Başlat</span>
+                </button>
+                <a href="https://www.instagram.com/yuusufali2026?fqnt=cWg3YnM5YWhqZTF1" target="_blank" rel="noopener noreferrer" class="px-7 py-4 rounded-full text-base font-semibold glass-card border border-pink-500/40 text-white hover:bg-pink-500/15 transition-all flex items-center gap-2 w-full sm:w-auto justify-center">
+                    <svg class="w-5 h-5 text-pink-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    <span>@yuusufali2026</span>
+                </a>
+            </div>
+
+            <!-- Live Countdown to 2027 -->
+            <div class="w-full max-w-3xl glass-card gold-border-glow rounded-3xl p-6 sm:p-8 relative overflow-hidden">
+                <div class="absolute top-2 left-3 text-lg opacity-80 animate-pulse">🎄</div>
+                <div class="absolute top-2 right-3 text-lg opacity-80 animate-pulse" style="animation-delay:0.8s">🎅</div>
+                <p class="text-xs sm:text-sm font-bold uppercase tracking-[0.25em] text-gold-300 mb-5">
+                    ⏳ 2027 Yılbaşına & Özel Kampanya Bitişine Kalan Süre
+                </p>
+                <div class="grid grid-cols-4 gap-3 sm:gap-6">
+                    <div class="bg-obsidian/85 rounded-2xl p-3 sm:p-5 border border-gold-500/25 shadow-inner">
+                        <span id="cd-days" class="font-display font-black text-2xl sm:text-5xl gold-text block">00</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-widest text-slate-400 mt-1 block">Gün</span>
+                    </div>
+                    <div class="bg-obsidian/85 rounded-2xl p-3 sm:p-5 border border-gold-500/25 shadow-inner">
+                        <span id="cd-hours" class="font-display font-black text-2xl sm:text-5xl gold-text block">00</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-widest text-slate-400 mt-1 block">Saat</span>
+                    </div>
+                    <div class="bg-obsidian/85 rounded-2xl p-3 sm:p-5 border border-gold-500/25 shadow-inner">
+                        <span id="cd-minutes" class="font-display font-black text-2xl sm:text-5xl gold-text block">00</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-widest text-slate-400 mt-1 block">Dakika</span>
+                    </div>
+                    <div class="bg-obsidian/85 rounded-2xl p-3 sm:p-5 border border-gold-500/25 shadow-inner">
+                        <span id="cd-seconds" class="font-display font-black text-2xl sm:text-5xl gold-text block">00</span>
+                        <span class="text-[10px] sm:text-xs uppercase tracking-widest text-slate-400 mt-1 block">Saniye</span>
+                    </div>
+                </div>
+                <p class="text-[11px] text-slate-400 mt-4">
+                    💡 Gökyüzünde uçan <strong class="text-gold-300">Noel Baba'ya</strong> tıkla hediye yağdır, ya da aşağıdaki formu doldurup <strong class="text-pink-400">@yuusufali2026</strong> Instagram'a anında aktar!
+                </p>
+            </div>
+        </section>
+
+        <!-- MARQUEE / NEW YEAR BANNER STRIP -->
+        <div class="border-y border-gold-500/30 bg-gradient-to-r from-red-950/50 via-midnight to-red-950/50 py-4 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 flex flex-wrap items-center justify-center gap-6 sm:gap-10 text-xs sm:text-sm font-bold tracking-widest uppercase text-gold-300">
+                <span>🎅 MUTLU YILLAR 2027</span>
+                <span>✦</span>
+                <span>🎄 YILBAŞI ÖZEL KAMPANYA</span>
+                <span>✦</span>
+                <span>🔥 KOPMALIK GALA BEAT</span>
+                <span>✦</span>
+                <span>REELS & TIKTOK PRODÜKSİYON</span>
+                <span>✦</span>
+                <span>META & GOOGLE ADS</span>
+            </div>
+        </div>
+
+        <!-- ABOUT US SECTION (HAKKIMIZDA) -->
+        <section id="hakkimizda" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="glass-card gold-border-glow rounded-[2.5rem] p-8 sm:p-12 lg:p-16 relative overflow-hidden">
+                <div class="absolute -left-24 -top-24 w-80 h-80 bg-red-600/15 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -right-24 -bottom-24 w-80 h-80 bg-gold-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
+                    <div class="lg:col-span-7">
+                        <span class="inline-block px-4 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-widest bg-gold-500/15 text-gold-300 border border-gold-400/40 mb-4">
+                            ✨ WONDERFUL MEDYA HAKKIMIZDA
+                        </span>
+                        <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mb-5 leading-tight">
+                            2027'de Markaları <span class="gold-text">Görünür & Unutulmaz</span> Kılıyoruz
+                        </h2>
+                        <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-5">
+                            <strong class="text-white">Wonderful Medya</strong>; yaratıcı prodüksiyon, dikkat çekici sosyal medya tasarımı, trend video kurgusu ve performans odaklı dijital reklam stratejilerini tek çatı altında buluşturan yeni nesil bir medya & kampanya markasıdır.
+                        </p>
+                        <p class="text-slate-400 text-sm sm:text-base leading-relaxed mb-8">
+                            2027 yılbaşı ruhunun enerjisini markaların hikâyeleriyle birleştiriyor; sıradan paylaşımlar yerine iz bırakan, etkileşim üreten ve satışa dönüşen kampanyalar tasarlıyoruz. Her projede hız, estetik ve ölçülebilir büyüme önceliğimizdir.
+                        </p>
+
+                        <div class="flex flex-wrap gap-3">
+                            <a href="#iletisim" class="btn-gold px-6 py-3 rounded-full text-sm">
+                                Bizimle Çalışın ✨
+                            </a>
+                            <a href="https://www.instagram.com/yuusufali2026?fqnt=cWg3YnM5YWhqZTF1" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-full text-sm font-bold border border-pink-500/40 text-pink-300 hover:bg-pink-500/15 transition">
+                                Instagram: @yuusufali2026
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                        <div class="bg-obsidian/85 rounded-2xl p-6 border border-gold-500/25 text-center">
+                            <span class="font-display font-black text-3xl sm:text-4xl gold-text block mb-1">2027</span>
+                            <span class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Yeni Nesil Kampanya Gücü</span>
+                        </div>
+                        <div class="bg-obsidian/85 rounded-2xl p-6 border border-red-500/30 text-center">
+                            <span class="font-display font-black text-3xl sm:text-4xl text-red-400 block mb-1">%40</span>
+                            <span class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Yılbaşı Özel Avantaj</span>
+                        </div>
+                        <div class="bg-obsidian/85 rounded-2xl p-6 border border-gold-500/25 text-center">
+                            <span class="font-display font-black text-3xl sm:text-4xl gold-text block mb-1">7/24</span>
+                            <span class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Hızlı İletişim & Destek</span>
+                        </div>
+                        <div class="bg-obsidian/85 rounded-2xl p-6 border border-emerald-500/30 text-center">
+                            <span class="font-display font-black text-3xl sm:text-4xl text-emerald-400 block mb-1">360°</span>
+                            <span class="text-xs text-slate-400 font-semibold uppercase tracking-wider">Kreatif, Video & Reklam</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAMPAIGN PACKAGES SECTION -->
+        <section id="kampanyalar" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold tracking-[0.3em] uppercase text-gold-400 block mb-3">🎄 2027 YILBAŞI ÖZEL PAKETLERİ</span>
+                <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mb-4">
+                    Yeni Yıla <span class="gold-text">Şaşalı Başlangıç</span> Paketleri
+                </h2>
+                <p class="text-slate-400 text-base sm:text-lg">
+                    Yılbaşına özel indirimli paketlerden birini seçin, form doldurulduğunda mesajınız anında Instagram'a hazırlansın.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+
+                <!-- Package 1: Silver -->
+                <div class="tilt-card glass-card gold-border-glow rounded-3xl p-8 flex flex-col justify-between relative group">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-slate-800 text-slate-200 border border-slate-600/50">
+                                ❄️ YILBAŞI BAŞLANGIÇ
+                            </span>
+                            <span class="text-xs font-semibold text-gold-400 line-through">₺18.500</span>
+                        </div>
+                        <h3 class="font-display font-bold text-2xl text-white mb-2">Gümüş Işıltı 2027</h3>
+                        <p class="text-sm text-slate-400 mb-6">Yeni yılda sosyal medyada düzenli ve şık bir vitrin oluşturmak isteyen markalar için.</p>
+                        
+                        <div class="mb-8">
+                            <span class="font-display font-black text-4xl text-white">₺12.900</span>
+                            <span class="text-slate-400 text-sm"> / aylık</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold-400 font-bold">✓</span>
+                                <span>12 Adet Özel Tasarım Instagram & Facebook Postu</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold-400 font-bold">✓</span>
+                                <span>4 Adet Kurgu & Trend Reels Videosu</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold-400 font-bold">✓</span>
+                                <span>Yılbaşına Özel Profil & Highlight Kapak Yenileme</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold-400 font-bold">✓</span>
+                                <span>Aylık Performans & Etkileşim Raporu</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="selectPackage('Gümüş Işıltı 2027 (₺12.900)')" class="w-full py-3.5 rounded-xl font-bold text-sm border border-gold-400/50 text-gold-200 hover:bg-gold-500 hover:text-obsidian transition-all">
+                        Bu Paketi Seç
+                    </button>
+                </div>
+
+                <!-- Package 2: Gold Prestige (Featured) -->
+                <div class="tilt-card glass-card rounded-3xl p-8 flex flex-col justify-between relative border-2 border-gold-400 shadow-[0_0_55px_rgba(212,175,55,0.28)] lg:-translate-y-4">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 px-5 py-1.5 rounded-full btn-gold text-xs uppercase tracking-widest whitespace-nowrap">
+                        🎅 2027 Favorisi • %35 İndirim
+                    </div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-6 mt-2">
+                            <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-red-600/25 text-red-200 border border-red-400/40">
+                                🎄 BÜYÜME & SATIŞ ODAKLI
+                            </span>
+                            <span class="text-xs font-semibold text-slate-400 line-through">₺32.000</span>
+                        </div>
+                        <h3 class="font-display font-bold text-2xl sm:text-3xl gold-text mb-2">Altın Prestij 2027</h3>
+                        <p class="text-sm text-slate-300 mb-6">Hem marka prestijini yükseltmek hem de reklamlarla satışlarını katlamak isteyenler için.</p>
+                        
+                        <div class="mb-8">
+                            <span class="font-display font-black text-5xl gold-text">₺20.900</span>
+                            <span class="text-slate-300 text-sm"> / aylık</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-sm text-slate-200 mb-8">
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold-400 font-bold">★</span>
+                                <span><strong>20 Adet</strong> Lüks Konsept Sosyal Medya Tasarımı</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold-400 font-bold">★</span>
+                                <span><strong>8 Adet</strong> Profesyonel Reels / TikTok Video Prodüksiyon</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold-400 font-bold">★</span>
+                                <span>Meta (Instagram & Facebook) Reklam Yönetimi</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold-400 font-bold">★</span>
+                                <span>2027 Yılbaşı Özel Kampanya & Çekiliş Kurgusu</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold-400 font-bold">★</span>
+                                <span>7/24 Özel Müşteri Temsilcisi & Haftalık Strateji</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="selectPackage('Altın Prestij 2027 (₺20.900)')" class="btn-gold w-full py-4 rounded-xl text-sm uppercase tracking-wider">
+                        Hemen Rezerve Et ✨
+                    </button>
+                </div>
+
+                <!-- Package 3: VIP Diamond -->
+                <div class="tilt-card glass-card gold-border-glow rounded-3xl p-8 flex flex-col justify-between relative">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-red-500/20 text-red-300 border border-red-400/40">
+                                👑 360° YILBAŞI GALA
+                            </span>
+                            <span class="text-xs font-semibold text-gold-400 line-through">₺55.000</span>
+                        </div>
+                        <h3 class="font-display font-bold text-2xl text-white mb-2">VIP Elmas Gala</h3>
+                        <p class="text-sm text-slate-400 mb-6">Sektöründe liderliği hedefleyen markalar için eksiksiz prodüksiyon, web ve reklam yönetimi.</p>
+                        
+                        <div class="mb-8">
+                            <span class="font-display font-black text-4xl text-white">₺36.500</span>
+                            <span class="text-slate-400 text-sm"> / aylık</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold-400 font-bold">✓</span>
+                                <span>Sınırsız Story & 30 Adet Premium Post Tasarımı</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold-400 font-bold">✓</span>
+                                <span>15 Adet Drone & Sinematik Mekan Çekimi</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold-400 font-bold">✓</span>
+                                <span>Meta + Google Ads + TikTok Reklam Optimizasyonu</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-gold-400 font-bold">✓</span>
+                                <span>Özel Kampanya Landing Page Web Tasarımı Hediye</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="selectPackage('VIP Elmas Gala (₺36.500)')" class="w-full py-3.5 rounded-xl font-bold text-sm border border-gold-400/50 text-gold-200 hover:bg-gold-500 hover:text-obsidian transition-all">
+                        VIP Başvuru Yap
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SERVICES SHOWCASE -->
+        <section id="hizmetler" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold tracking-[0.3em] uppercase text-gold-400 block mb-3">YARATICI GÜCÜMÜZ</span>
+                <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mb-4">
+                    Wonderful Medya <span class="gold-text">Ayrıcalıkları</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-card gold-border-glow rounded-2xl p-6 hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-400/30 flex items-center justify-center text-2xl mb-5">🎬</div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Sinematik Prodüksiyon</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">4K çekimler, dinamik kurgu ve viral ses tasarımlarıyla izlenme rekorları kıran içerikler üretiyoruz.</p>
+                </div>
+
+                <div class="glass-card gold-border-glow rounded-2xl p-6 hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-400/30 flex items-center justify-center text-2xl mb-5">🚀</div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Performans Pazarlama</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">Bütçenizi boşa harcamayan, doğrudan müşteri ve satış dönüşümü odaklı nokta atışı hedeflemeler.</p>
+                </div>
+
+                <div class="glass-card gold-border-glow rounded-2xl p-6 hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-400/30 flex items-center justify-center text-2xl mb-5">👑</div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Lüks Marka Kimliği</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">Logo, kurumsal kimlik, ambalaj ve sosyal medya estetiğinde akılda kalıcı prestijli tasarımlar.</p>
+                </div>
+
+                <div class="glass-card gold-border-glow rounded-2xl p-6 hover:-translate-y-2 transition-transform duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-400/30 flex items-center justify-center text-2xl mb-5">🌐</div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Modern Web & E-Ticaret</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">Hızlı, mobil uyumlu, animasyonlu ve yüksek dönüşüm sağlayan modern web deneyimleri.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE NEW YEAR LUCKY WHEEL -->
+        <section id="sans-carki" class="py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+            <div class="glass-card gold-border-glow rounded-[2.5rem] p-8 sm:p-12 lg:p-16 relative overflow-hidden">
+                <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-gold-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="text-center lg:text-left">
+                        <span class="inline-block px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest bg-red-600/20 text-red-300 border border-red-500/30 mb-4">
+                            🎁 2027 Yılbaşı Şans Çarkı
+                        </span>
+                        <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mb-4 leading-tight">
+                            Çarkı Çevir, <span class="gold-text">Yeni Yıl Hediyeni Kap!</span>
+                        </h2>
+                        <p class="text-slate-300 text-base mb-8 leading-relaxed">
+                            Yeni yıl şansınızı deneyin! Kazandığınız kupon otomatik olarak aşağıdaki teklif formuna işlenir ve Instagram mesajınıza eklenir.
+                        </p>
+
+                        <div id="wheel-result-box" class="hidden mb-6 p-5 rounded-2xl bg-gold-500/15 border border-gold-400/50">
+                            <p class="text-xs uppercase tracking-widest text-gold-300 font-bold mb-1">🎉 Tebrikler! Kazandığınız Ödül:</p>
+                            <p id="wheel-prize-text" class="font-display font-bold text-2xl text-white mb-2"></p>
+                            <p class="text-xs text-slate-300">Kupon Kodunuz: <span id="wheel-coupon" class="font-mono font-bold text-gold-300 bg-obsidian px-2.5 py-1 rounded border border-gold-500/30">WONDER2027</span></p>
+                        </div>
+
+                        <button id="spin-btn" onclick="spinWheel()" class="btn-gold px-9 py-4 rounded-full text-base inline-flex items-center gap-3">
+                            <span>🎡 Şans Çarkını Çevir</span>
+                        </button>
+                    </div>
+
+                    <div class="flex flex-col items-center justify-center relative">
+                        <div class="relative w-72 h-72 sm:w-80 sm:h-80">
+                            <div class="absolute -top-4 left-1/2 -translate-x-1/2 z-30 w-0 h-0 border-l-[14px] border-l-transparent border-r-[14px] border-r-transparent border-t-[26px] border-t-red-500 drop-shadow-[0_4px_10px_rgba(239,68,68,0.8)]"></div>
+                            <canvas id="wheel-canvas" width="320" height="320" class="w-full h-full rounded-full shadow-[0_0_50px_rgba(212,175,55,0.4)] border-4 border-gold-400 transition-transform duration-[4500ms] ease-[cubic-bezier(0.17,0.67,0.12,0.99)]"></canvas>
+                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-14 h-14 rounded-full bg-obsidian border-2 border-gold-400 flex items-center justify-center shadow-lg z-20">
+                                <span class="font-display font-black text-lg gold-text">W</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION (SIK SORULAN SORULAR) -->
+        <section id="sss" class="py-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-xs font-bold tracking-[0.3em] uppercase text-gold-400 block mb-3">❓ MERAK EDİLENLER</span>
+                <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mb-4">
+                    Sık Sorulan <span class="gold-text">Sorular</span>
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base">
+                    2027 yılbaşı kampanyaları, çalışma süreci ve Instagram yönlendirmesi hakkında en çok sorulan sorular.
+                </p>
+            </div>
+
+            <div class="space-y-4" id="faq-accordion">
+                <!-- FAQ 1 -->
+                <div class="glass-card gold-border-glow rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(0)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-white hover:text-gold-300 transition">
+                        <span>🎄 2027 Yılbaşı indirimleri ne zamana kadar geçerli?</span>
+                        <span id="faq-icon-0" class="text-gold-400 text-xl font-bold transition-transform">+</span>
+                    </button>
+                    <div id="faq-body-0" class="hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-3">
+                        2027 yılbaşı gala kampanyamız ve %40'a varan paket indirimlerimiz yılbaşı dönemine özel kontenjanlarla sınırlıdır. Erken başvuru yapan markalarımıza ekstra yılbaşı konsept tasarımları ve kupon avantajları tanımlanır.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="glass-card gold-border-glow rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(1)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-white hover:text-gold-300 transition">
+                        <span>📩 Form doldurduğumda doğrudan Instagram'a nasıl aktarılıyor?</span>
+                        <span id="faq-icon-1" class="text-gold-400 text-xl font-bold transition-transform">+</span>
+                    </button>
+                    <div id="faq-body-1" class="hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-3">
+                        Formu doldurup gönderdiğiniz anda girdiğiniz tüm bilgiler (ad soyad, marka, telefon, seçilen paket, kupon kodu ve not) otomatik olarak panoya kopyalanır ve hazır bir yılbaşı teklif mesajıyla doğrudan <strong class="text-pink-400">@yuusufali2026</strong> Instagram profiline yönlendirilirsiniz; tek yapmanız gereken DM'de yapıştırıp göndermektir!
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="glass-card gold-border-glow rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(2)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-white hover:text-gold-300 transition">
+                        <span>🔥 Arka plandaki kopmalık müzik ve görsel efektleri kontrol edebilir miyim?</span>
+                        <span id="faq-icon-2" class="text-gold-400 text-xl font-bold transition-transform">+</span>
+                    </button>
+                    <div id="faq-body-2" class="hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-3">
+                        Evet! Sol alttaki müzik çalardan veya üst menüdeki <strong>"Beat Aç"</strong> butonundan 152 BPM kopmalık gala parçalarını başlatabilir, <strong>⏭</strong> butonuyla parçalar arasında geçiş yapabilir ve <strong>⚡</strong> butonuyla ritme duyarlı havai fişek / flaş senkronizasyonunu açıp kapatabilirsiniz.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="glass-card gold-border-glow rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(3)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-white hover:text-gold-300 transition">
+                        <span>🎬 Hangi sektörlere sosyal medya ve reklam hizmeti veriyorsunuz?</span>
+                        <span id="faq-icon-3" class="text-gold-400 text-xl font-bold transition-transform">+</span>
+                    </button>
+                    <div id="faq-body-3" class="hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-3">
+                        E-ticaret, moda & butik, yeme-içme & restoran, güzellik & klinik, otomotiv, etkinlik/organizasyon ve bireysel marka/içerik üreticileri dahil pek çok sektöre özel 360° dijital medya ve reklam çözümleri sunuyoruz.
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="glass-card gold-border-glow rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(4)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-white hover:text-gold-300 transition">
+                        <span>🎁 Noel Baba'ya tıklayınca veya çarkı çevirince ne kazanırım?</span>
+                        <span id="faq-icon-4" class="text-gold-400 text-xl font-bold transition-transform">+</span>
+                    </button>
+                    <div id="faq-body-4" class="hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/10 pt-3">
+                        Gökyüzündeki Noel Baba'ya tıkladığınızda hediye kutuları yağar ve <strong class="text-gold-300">NOEL2027</strong> (%15 ekstra indirim) kodu aktif olur. Şans çarkından kazandığınız kuponlar da teklif formuna otomatik eklenir.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT & INSTANT INSTAGRAM DIRECT FORM SECTION -->
+        <section id="iletisim" class="py-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <div class="glass-card gold-border-glow rounded-3xl p-8 sm:p-12">
+                <div class="text-center mb-10">
+                    <span class="text-xs font-bold tracking-[0.3em] uppercase text-gold-400 block mb-2">📲 FORM DOLDUĞU AN INSTA'YA AKTARIM</span>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mb-3">
+                        Yılbaşı Teklif Formu <span class="gold-text">(@yuusufali2026)</span>
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base">
+                        Formu doldurduğunuzda bilgileriniz otomatik kopyalanır ve doğrudan <a href="https://www.instagram.com/yuusufali2026?fqnt=cWg3YnM5YWhqZTF1" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:underline font-semibold">@yuusufali2026</a> Instagram hesabına yönlendirilirsiniz.
+                    </p>
+                </div>
+
+                <form id="quote-form" onsubmit="handleFormSubmit(event)" class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-gold-300 mb-2">Adınız Soyadınız *</label>
+                            <input type="text" id="f-name" required placeholder="Örn: Yusuf Özer" class="w-full px-4 py-3.5 rounded-xl bg-obsidian/90 border border-gold-500/30 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-gold-300 mb-2">Marka / İşletme Adı *</label>
+                            <input type="text" id="f-brand" required placeholder="Örn: Wonderful Medya" class="w-full px-4 py-3.5 rounded-xl bg-obsidian/90 border border-gold-500/30 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 transition">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-gold-300 mb-2">Telefon / WhatsApp *</label>
+                            <input type="tel" id="f-phone" required placeholder="05XX XXX XX XX" class="w-full px-4 py-3.5 rounded-xl bg-obsidian/90 border border-gold-500/30 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-gold-300 mb-2">İlgilendiğiniz 2027 Paketi</label>
+                            <select id="package-select" class="w-full px-4 py-3.5 rounded-xl bg-obsidian/90 border border-gold-500/30 text-white focus:outline-none focus:border-gold-400 transition">
+                                <option value="Altın Prestij 2027 (₺20.900)">Altın Prestij 2027 (₺20.900) - Önerilen</option>
+                                <option value="Gümüş Işıltı 2027 (₺12.900)">Gümüş Işıltı 2027 (₺12.900)</option>
+                                <option value="VIP Elmas Gala (₺36.500)">VIP Elmas Gala (₺36.500)</option>
+                                <option value="Özel Kurumsal Teklif">Özel Kurumsal Teklif İstiyorum</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-gold-300 mb-2">Kazanılan Kupon Kodu & Mesaj Notunuz</label>
+                        <input type="text" id="coupon-input" placeholder="Kupon kodunuzu veya 2027 projenizle ilgili notunuzu yazın..." class="w-full px-4 py-3.5 rounded-xl bg-obsidian/90 border border-gold-500/30 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 transition">
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <button type="submit" class="btn-gold flex-1 py-4 rounded-xl text-base uppercase tracking-wider flex items-center justify-center gap-2">
+                            <span>🚀 Gönder ve Direk Insta'ya Aktar</span>
+                        </button>
+                        <a href="https://www.instagram.com/yuusufali2026?fqnt=cWg3YnM5YWhqZTF1" target="_blank" rel="noopener noreferrer" class="px-6 py-4 rounded-xl font-bold text-sm border border-pink-500/50 text-pink-300 hover:bg-pink-500/15 transition flex items-center justify-center gap-2">
+                            <span>@yuusufali2026 Aç</span>
+                        </a>
+                    </div>
+                </form>
+
+                <!-- Success & Insta Redirect Box -->
+                <div id="form-success" class="hidden mt-6 p-5 rounded-2xl bg-emerald-500/15 border border-emerald-400/40 text-center space-y-3">
+                    <p class="font-display font-bold text-xl text-emerald-300">🎊 Form Hazırlandı & Panoya Kopyalandı!</p>
+                    <p class="text-sm text-slate-200">
+                        Teklif metniniz panoya kopyalandı. Instagram sekmesi açılmadıysa aşağıdaki butona basarak <strong class="text-pink-400">@yuusufali2026</strong> DM'ye yapıştırıp gönderebilirsiniz:
+                    </p>
+                    <a id="manual-insta-btn" href="https://www.instagram.com/yuusufali2026?fqnt=cWg3YnM5YWhqZTF1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-pink-600 to-purple-600 text-white font-bold text-sm shadow-lg hover:scale-105 transition">
+                        📸 Instagram (@yuusufali2026) DM'ye Git
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-20 border-t border-gold-500/20 bg-obsidian/95 py-12 px-4 text-center pb-24 sm:pb-14">
+        <div class="max-w-7xl mx-auto flex flex-col items-center">
+            <div class="font-display font-black text-2xl gold-text tracking-widest mb-2">WONDERFUL MEDYA</div>
+            <p class="text-slate-400 text-sm mb-5">🎄 Mutlu Yıllar 2027 • Markanızın Dijitaldeki En Parlak Sahnesi ✨</p>
+            <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-sm text-slate-300 mb-6">
+                <a href="#hakkimizda" class="hover:text-gold-300 transition">Hakkımızda</a>
+                <span>•</span>
+                <a href="#kampanyalar" class="hover:text-gold-300 transition">2027 Paketleri</a>
+                <span>•</span>
+                <a href="#sans-carki" class="hover:text-gold-300 transition">Şans Çarkı</a>
+                <span>•</span>
+                <a href="#sss" class="hover:text-gold-300 transition">S.S.S.</a>
+                <span>•</span>
+                <a href="https://www.instagram.com/yuusufali2026?fqnt=cWg3YnM5YWhqZTF1" target="_blank" rel="noopener noreferrer" class="hover:text-pink-400 transition flex items-center gap-1.5 font-semibold">
+                    <svg class="w-4 h-4 text-pink-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    @yuusufali2026
+                </a>
+            </div>
+            <p class="text-xs text-slate-600">© 2026 - 2027 Wonderful Medya. Tüm Hakları Saklıdır. Mutlu Yıllar!</p>
+        </div>
+    </footer>
+
+    <!-- Santa Surprise Toast Notification -->
+    <div id="santa-toast" class="hidden fixed bottom-24 left-1/2 -translate-x-1/2 z-50 gift-toast max-w-md w-[92%] glass-card border-2 border-red-500 shadow-[0_0_40px_rgba(239,68,68,0.55)] rounded-2xl p-4 text-center">
+        <div class="text-3xl mb-1">🎅🎁</div>
+        <h4 class="font-display font-bold text-base text-gold-300">Noel Baba Hediyeni Bıraktı!</h4>
+        <p class="text-xs text-slate-200 mt-1">Tüm paketlerde geçerli ekstra <strong class="text-red-400">%15 İndirim</strong> kuponun forma tanımlandı: <span class="font-mono font-bold text-gold-300 bg-obsidian px-2 py-0.5 rounded">NOEL2027</span></p>
+    </div>
+
+    <script>
+        // ==========================================
+        // 0. HIGH-ENERGY "KOPMALIK" WEB AUDIO ENGINE
+        // ==========================================
+        let audioCtx = null;
+        let isMusicPlaying = false;
+        let musicTimer = null;
+        let currentTrackIndex = 0;
+        let beatSyncEnabled = true;
+        let noteStep = 0;
+
+        const N = {
+            C4: 261.63, D4: 293.66, Eb4: 311.13, E4: 329.63, F4: 349.23, G4: 392.00, Ab4: 415.30, A4: 440.00, Bb4: 466.16, B4: 493.88,
+            C5: 523.25, D5: 587.33, Eb5: 622.25, E5: 659.25, F5: 698.46, G5: 783.99, Ab5: 830.61, A5: 880.00,
+            C2: 65.41, F2: 87.31, G2: 98.00, A2: 110.00, D2: 73.42,
+            C3: 130.81, F3: 174.61, G3: 196.00, A3: 220.00, D3: 146.83
+        };
+
+        // 16-step high-energy club/festival patterns ([leadFreq, bassFreq, kick, snareOrHat])
+        const tracks = [
+            {
+                name: "2027 New Year Bass Drop (152 BPM)",
+                tempo: 152,
+                steps: [
+                    // Bar 1 - Drop Kick + Saw/Chime Stabs
+                    [N.E5, N.C2, true, false], [N.E5, N.C3, false, true], [N.G5, N.C2, true, false], [N.E5, N.G2, false, true],
+                    [N.A5, N.C2, true, true],  [N.G5, N.C3, false, true], [N.E5, N.C2, true, false], [N.D5, N.G2, false, true],
+                    // Bar 2
+                    [N.C5, N.G2, true, false], [N.D5, N.G3, false, true], [N.E5, N.G2, true, false], [N.G5, N.D3, false, true],
+                    [N.A5, N.G2, true, true],  [N.G5, N.G3, false, true], [N.E5, N.G2, true, false], [null, N.D3, false, true],
+                    // Bar 3 - F power hype
+                    [N.F5, N.F2, true, false], [N.F5, N.F3, false, true], [N.A5, N.F2, true, false], [N.G5, N.C3, false, true],
+                    [N.F5, N.F2, true, true],  [N.E5, N.F3, false, true], [N.D5, N.F2, true, false], [N.C5, N.C3, false, true],
+                    // Bar 4 - Climax build & drop
+                    [N.G5, N.G2, true, false], [N.G5, N.G3, false, true], [N.A5, N.G2, true, false], [N.B4, N.D3, false, true],
+                    [N.C5, N.C2, true, true],  [N.E5, N.C3, false, true], [N.G5, N.G2, true, true],  [N.A5, N.C3, true, true]
+                ]
+            },
+            {
+                name: "Santa Club Festival Hype (158 BPM)",
+                tempo: 158,
+                steps: [
+                    [N.G4, N.G2, true, false], [N.G4, N.G3, false, true], [N.A4, N.G2, true, false], [N.B4, N.D3, false, true],
+                    [N.D5, N.G2, true, true],  [N.B4, N.G3, false, true], [N.G4, N.G2, true, false], [N.A4, N.D3, false, true],
+                    [N.A4, N.A2, true, false], [N.A4, N.A3, false, true], [N.B4, N.A2, true, false], [N.C5, N.E3, false, true],
+                    [N.E5, N.A2, true, true],  [N.D5, N.A3, false, true], [N.B4, N.A2, true, false], [N.A4, N.E3, false, true],
+                    [N.B4, N.D2, true, false], [N.B4, N.D3, false, true], [N.C5, N.D2, true, false], [N.D5, N.A2, false, true],
+                    [N.G5, N.D2, true, true],  [N.E5, N.D3, false, true], [N.D5, N.D2, true, false], [N.B4, N.A2, false, true],
+                    [N.A4, N.G2, true, false], [N.B4, N.G3, false, true], [N.D5, N.G2, true, true],  [N.E5, N.D3, true, true],
+                    [N.G5, N.G2, true, true],  [N.G5, N.G3, true, true],  [N.A5, N.C2, true, true],  [N.G5, N.G2, true, true]
+                ]
+            }
+        ];
+
+        function initAudio() {
+            if (!audioCtx) {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                audioCtx = new AudioContextClass();
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+        }
+
+        function playLeadSynth(freq, time, duration = 0.16) {
+            if (!audioCtx || !freq) return;
+            const osc1 = audioCtx.createOscillator();
+            const osc2 = audioCtx.createOscillator();
+            const filter = audioCtx.createBiquadFilter();
+            const gain = audioCtx.createGain();
+
+            osc1.type = 'sawtooth';
+            osc2.type = 'triangle';
+            osc1.frequency.setValueAtTime(freq, time);
+            osc2.frequency.setValueAtTime(freq * 2, time);
+
+            filter.type = 'lowpass';
+            filter.frequency.setValueAtTime(freq * 6, time);
+            filter.frequency.exponentialRampToValueAtTime(freq * 2, time + duration);
+
+            gain.gain.setValueAtTime(0.001, time);
+            gain.gain.exponentialRampToValueAtTime(0.085, time + 0.012);
+            gain.gain.exponentialRampToValueAtTime(0.0008, time + duration);
+
+            osc1.connect(filter);
+            osc2.connect(filter);
+            filter.connect(gain);
+            gain.connect(audioCtx.destination);
+
+            osc1.start(time);
+            osc2.start(time);
+            osc1.stop(time + duration + 0.02);
+            osc2.stop(time + duration + 0.02);
+        }
+
+        function playPunchyDrums(bassFreq, time, hasKick, hasHat) {
+            if (!audioCtx) return;
+
+            if (bassFreq) {
+                const bass = audioCtx.createOscillator();
+                const bGain = audioCtx.createGain();
+                bass.type = 'sine';
+                bass.frequency.setValueAtTime(bassFreq, time);
+                bGain.gain.setValueAtTime(0.001, time);
+                bGain.gain.exponentialRampToValueAtTime(0.24, time + 0.015);
+                bGain.gain.exponentialRampToValueAtTime(0.001, time + 0.18);
+                bass.connect(bGain);
+                bGain.connect(audioCtx.destination);
+                bass.start(time);
+                bass.stop(time + 0.2);
+            }
+
+            if (hasKick) {
+                const kick = audioCtx.createOscillator();
+                const kGain = audioCtx.createGain();
+                kick.type = 'sine';
+                kick.frequency.setValueAtTime(165, time);
+                kick.frequency.exponentialRampToValueAtTime(38, time + 0.11);
+                kGain.gain.setValueAtTime(0.28, time);
+                kGain.gain.exponentialRampToValueAtTime(0.001, time + 0.13);
+                kick.connect(kGain);
+                kGain.connect(audioCtx.destination);
+                kick.start(time);
+                kick.stop(time + 0.14);
+            }
+
+            if (hasHat) {
+                // Crisp high-frequency bell/hat sparkle
+                const hat = audioCtx.createOscillator();
+                const hGain = audioCtx.createGain();
+                hat.type = 'square';
+                hat.frequency.setValueAtTime(5200, time);
+                hat.frequency.exponentialRampToValueAtTime(2400, time + 0.045);
+                hGain.gain.setValueAtTime(0.022, time);
+                hGain.gain.exponentialRampToValueAtTime(0.0005, time + 0.05);
+                hat.connect(hGain);
+                hGain.connect(audioCtx.destination);
+                hat.start(time);
+                hat.stop(time + 0.06);
+            }
+        }
+
+        function triggerBeatFlash() {
+            const flash = document.getElementById('beat-flash');
+            if (!flash) return;
+            flash.style.opacity = '1';
+            setTimeout(() => {
+                flash.style.opacity = '0';
+            }, 90);
+        }
+
+        function runMusicLoop() {
+            if (!isMusicPlaying) return;
+            const track = tracks[currentTrackIndex];
+            // 16th note step duration
+            const stepDurationMs = (60 / track.tempo / 4) * 1000;
+            const step = track.steps[noteStep % track.steps.length];
+            const now = audioCtx.currentTime;
+
+            playLeadSynth(step[0], now, (stepDurationMs / 1000) * 1.15);
+            playPunchyDrums(step[1], now, step[2], step[3]);
+
+            if (beatSyncEnabled && step[2]) {
+                triggerBeatFlash();
+                if (noteStep % 8 === 0 && typeof createFirework === 'function') {
+                    createFirework(
+                        Math.random() * window.innerWidth * 0.8 + window.innerWidth * 0.1,
+                        Math.random() * window.innerHeight * 0.38 + 70
+                    );
+                }
+            }
+
+            noteStep++;
+            musicTimer = setTimeout(runMusicLoop, stepDurationMs);
+        }
+
+        function updateMusicUI() {
+            const playIcon = document.getElementById('play-icon');
+            const pauseIcon = document.getElementById('pause-icon');
+            const eqBars = document.getElementById('eq-bars');
+            const subText = document.getElementById('music-status-sub');
+            const navLabel = document.getElementById('nav-music-label');
+            const heroLabel = document.getElementById('hero-music-label');
+            const trackTitle = document.getElementById('track-title');
+
+            trackTitle.textContent = tracks[currentTrackIndex].name;
+
+            if (isMusicPlaying) {
+                playIcon.classList.add('hidden');
+                pauseIcon.classList.remove('hidden');
+                eqBars.classList.add('eq-playing');
+                subText.textContent = '🔥 Kopuyor • Ritim & Fişek aktif!';
+                if (navLabel) navLabel.textContent = 'Durdur';
+                if (heroLabel) heroLabel.textContent = 'Beat'i Durdur';
+            } else {
+                playIcon.classList.remove('hidden');
+                pauseIcon.classList.add('hidden');
+                eqBars.classList.remove('eq-playing');
+                subText.textContent = 'Duraklatıldı • Kopmak için tıkla';
+                if (navLabel) navLabel.textContent = 'Beat Aç';
+                if (heroLabel) heroLabel.textContent = 'Kopmalık Beat'i Başlat';
+            }
+        }
+
+        function toggleMusic() {
+            initAudio();
+            if (isMusicPlaying) {
+                isMusicPlaying = false;
+                clearTimeout(musicTimer);
+            } else {
+                isMusicPlaying = true;
+                runMusicLoop();
+            }
+            updateMusicUI();
+        }
+
+        function switchTrack() {
+            initAudio();
+            currentTrackIndex = (currentTrackIndex + 1) % tracks.length;
+            noteStep = 0;
+            if (!isMusicPlaying) {
+                isMusicPlaying = true;
+                runMusicLoop();
+            }
+            updateMusicUI();
+        }
+
+        function toggleBeatSync() {
+            beatSyncEnabled = !beatSyncEnabled;
+            const btn = document.getElementById('beat-sync-btn');
+            btn.style.opacity = beatSyncEnabled ? '1' : '0.45';
+        }
+
+        // ==========================================
+        // 1. TOP FAIRY LIGHTS GENERATOR
+        // ==========================================
+        const lightsContainer = document.getElementById('fairy-lights');
+        const bulbCount = Math.floor(window.innerWidth / 44);
+        for (let i = 0; i < bulbCount; i++) {
+            const b = document.createElement('span');
+            b.className = 'bulb';
+            lightsContainer.appendChild(b);
+        }
+
+        // ==========================================
+        // 2. MOBILE MENU TOGGLE
+        // ==========================================
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // ==========================================
+        // 3. COUNTDOWN TO JAN 1, 2027
+        // ==========================================
+        const targetDate = new Date('January 1, 2027 00:00:00').getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const gap = targetDate - now;
+
+            if (gap <= 0) {
+                document.getElementById('cd-days').innerText = '00';
+                document.getElementById('cd-hours').innerText = '00';
+                document.getElementById('cd-minutes').innerText = '00';
+                document.getElementById('cd-seconds').innerText = '00';
+                return;
+            }
+
+            const second = 1000;
+            const minute = second * 60;
+            const hour = minute * 60;
+            const day = hour * 24;
+
+            const d = Math.floor(gap / day);
+            const h = Math.floor((gap % day) / hour);
+            const m = Math.floor((gap % hour) / minute);
+            const s = Math.floor((gap % minute) / second);
+
+            document.getElementById('cd-days').innerText = String(d).padStart(2, '0');
+            document.getElementById('cd-hours').innerText = String(h).padStart(2, '0');
+            document.getElementById('cd-minutes').innerText = String(m).padStart(2, '0');
+            document.getElementById('cd-seconds').innerText = String(s).padStart(2, '0');
+        }
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // ==========================================
+        // 4. MULTI-LAYER SNOWFALL, SANTA SLEIGH & FIREWORKS CANVAS
+        // ==========================================
+        const canvas = document.getElementById('festive-canvas');
+        const ctx = canvas.getContext('2d');
+        const santaHitbox = document.getElementById('santa-hitbox');
+        let cw, ch;
+
+        function resizeCanvas() {
+            cw = canvas.width = window.innerWidth;
+            ch = canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        const snowflakes = [];
+        const snowCount = window.innerWidth < 640 ? 110 : 190;
+
+        for (let i = 0; i < snowCount; i++) {
+            const layer = Math.random();
+            snowflakes.push({
+                x: Math.random() * cw,
+                y: Math.random() * ch,
+                r: layer < 0.5 ? Math.random() * 1.8 + 1 : (layer < 0.85 ? Math.random() * 2.5 + 2 : Math.random() * 3.5 + 3),
+                vy: layer < 0.5 ? Math.random() * 0.9 + 0.5 : (layer < 0.85 ? Math.random() * 1.6 + 1 : Math.random() * 2.4 + 1.5),
+                vx: (Math.random() - 0.5) * 0.7,
+                wobble: Math.random() * Math.PI * 2,
+                wobbleSpeed: Math.random() * 0.03 + 0.01,
+                alpha: layer < 0.5 ? 0.45 : (layer < 0.85 ? 0.75 : 0.95),
+                isGoldStar: Math.random() > 0.86
+            });
+        }
+
+        const santa = {
+            x: -280,
+            y: 95,
+            baseY: 95,
+            speed: 2.5,
+            angle: 0,
+            trail: [],
+            gifts: []
+        };
+
+        function drawSantaAndReindeer(s) {
+            ctx.save();
+            ctx.translate(s.x, s.y);
+            const bob = Math.sin(s.angle) * 0.04;
+            ctx.rotate(bob);
+
+            const magicGrad = ctx.createLinearGradient(-140, 0, 120, 0);
+            magicGrad.addColorStop(0, 'rgba(212, 175, 55, 0)');
+            magicGrad.addColorStop(0.5, 'rgba(247, 208, 96, 0.35)');
+            magicGrad.addColorStop(1, 'rgba(239, 68, 68, 0.45)');
+            ctx.fillStyle = magicGrad;
+            ctx.beginPath();
+            ctx.ellipse(10, 16, 130, 10, 0, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.strokeStyle = 'rgba(247, 208, 96, 0.75)';
+            ctx.lineWidth = 1.4;
+            ctx.beginPath();
+            ctx.moveTo(-25, 10);
+            ctx.quadraticCurveTo(35, 18, 115, 6);
+            ctx.stroke();
+
+            ctx.strokeStyle = '#F7D060';
+            ctx.lineWidth = 3;
+            ctx.lineCap = 'round';
+            ctx.beginPath();
+            ctx.moveTo(-75, 24);
+            ctx.lineTo(-22, 24);
+            ctx.quadraticCurveTo(-8, 24, -6, 13);
+            ctx.stroke();
+
+            ctx.fillStyle = '#dc2626';
+            ctx.strokeStyle = '#FCE8A6';
+            ctx.lineWidth = 1.8;
+            ctx.beginPath();
+            ctx.moveTo(-74, 6);
+            ctx.quadraticCurveTo(-78, 21, -55, 21);
+            ctx.lineTo(-24, 21);
+            ctx.quadraticCurveTo(-14, 21, -14, 8);
+            ctx.quadraticCurveTo(-28, 12, -45, 8);
+            ctx.quadraticCurveTo(-60, 2, -74, 6);
+            ctx.closePath();
+            ctx.fill();
+            ctx.stroke();
+
+            ctx.fillStyle = '#92400e';
+            ctx.beginPath();
+            ctx.arc(-60, 4, 11, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = '#fbbf24';
+            ctx.fillRect(-56, -6, 6, 6);
+            ctx.fillStyle = '#10b981';
+            ctx.fillRect(-66, -4, 6, 6);
+
+            ctx.fillStyle = '#ef4444';
+            ctx.beginPath();
+            ctx.arc(-40, 4, 10, Math.PI, 0);
+            ctx.fill();
+            ctx.fillStyle = '#fde68a';
+            ctx.beginPath();
+            ctx.arc(-38, -7, 5.5, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = '#ffffff';
+            ctx.beginPath();
+            ctx.arc(-35, -4, 5.5, 0, Math.PI);
+            ctx.fill();
+            ctx.fillStyle = '#dc2626';
+            ctx.beginPath();
+            ctx.moveTo(-44, -9);
+            ctx.lineTo(-32, -9);
+            ctx.lineTo(-46, -18);
+            ctx.closePath();
+            ctx.fill();
+            ctx.fillStyle = '#ffffff';
+            ctx.beginPath();
+            ctx.arc(-47, -18, 2.5, 0, Math.PI * 2);
+            ctx.fill();
+
+            const deerPositions = [42, 85, 128];
+            deerPositions.forEach((dx, idx) => {
+                const gallop = Math.sin(s.angle * 3 + idx) * 3;
+                ctx.save();
+                ctx.translate(dx, gallop);
+
+                ctx.fillStyle = '#9a5b25';
+                ctx.beginPath();
+                ctx.ellipse(0, 8, 13, 6.5, 0, 0, Math.PI * 2);
+                ctx.fill();
+
+                ctx.strokeStyle = '#783f12';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.moveTo(-8, 12);
+                ctx.lineTo(-12 - gallop, 22);
+                ctx.moveTo(8, 12);
+                ctx.lineTo(13 + gallop, 22);
+                ctx.stroke();
+
+                ctx.fillStyle = '#b46b2c';
+                ctx.beginPath();
+                ctx.arc(13, 1, 5.5, 0, Math.PI * 2);
+                ctx.fill();
+
+                ctx.strokeStyle = '#F7D060';
+                ctx.lineWidth = 1.4;
+                ctx.beginPath();
+                ctx.moveTo(11, -4);
+                ctx.lineTo(8, -12);
+                ctx.moveTo(9, -8);
+                ctx.lineTo(13, -11);
+                ctx.stroke();
+
+                if (idx === 2) {
+                    ctx.fillStyle = '#ff1e42';
+                    ctx.shadowColor = '#ff1e42';
+                    ctx.shadowBlur = 12;
+                    ctx.beginPath();
+                    ctx.arc(19, 1, 3.2, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.shadowBlur = 0;
+                }
+
+                ctx.restore();
+            });
+
+            ctx.restore();
+        }
+
+        function spawnFallingGift(x, y) {
+            const boxColors = ['#ef4444', '#10b981', '#3b82f6', '#d946ef', '#f59e0b'];
+            santa.gifts.push({
+                x: x,
+                y: y,
+                vx: (Math.random() - 0.5) * 2.5,
+                vy: Math.random() * 1.5 + 1.8,
+                size: Math.random() * 8 + 14,
+                rot: Math.random() * Math.PI,
+                vRot: (Math.random() - 0.5) * 0.08,
+                color: boxColors[Math.floor(Math.random() * boxColors.length)]
+            });
+        }
+
+        function triggerSantaGiftDrop() {
+            const dropX = (santa.x > 40 && santa.x < cw - 40) ? santa.x : cw * 0.5;
+            const dropY = (santa.x > 40 && santa.x < cw - 40) ? santa.y + 15 : 130;
+
+            for (let i = 0; i < 14; i++) {
+                spawnFallingGift(dropX + (Math.random() - 0.5) * 140, dropY + (Math.random() - 0.5) * 30);
+            }
+            createFirework(dropX, dropY);
+
+            const couponInput = document.getElementById('coupon-input');
+            if (couponInput && !couponInput.value.includes('NOEL2027')) {
+                couponInput.value = couponInput.value
+                    ? couponInput.value + ' + NOEL2027 (%15 Ekstra İndirim)'
+                    : 'Kupon: NOEL2027 (Noel Baba %15 Ekstra İndirim)';
+            }
+
+            const toast = document.getElementById('santa-toast');
+            toast.classList.remove('hidden');
+            clearTimeout(window.toastTimeout);
+            window.toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 4800);
+        }
+
+        const fireworks = [];
+        const particles = [];
+        const colors = ['#FCE8A6', '#D4AF37', '#F7D060', '#FF4D6D', '#38BDF8', '#34D399', '#FFFFFF'];
+
+        function createFirework(tx, ty) {
+            fireworks.push({
+                x: tx,
+                y: ch,
+                tx: tx,
+                ty: ty,
+                speed: 8,
+                color: colors[Math.floor(Math.random() * colors.length)]
+            });
+        }
+
+        function explodeFirework(x, y, color) {
+            const count = 48;
+            for (let i = 0; i < count; i++) {
+                const angle = (Math.PI * 2 / count) * i;
+                const velocity = Math.random() * 4.5 + 1.5;
+                particles.push({
+                    x: x,
+                    y: y,
+                    vx: Math.cos(angle) * velocity,
+                    vy: Math.sin(angle) * velocity,
+                    alpha: 1,
+                    decay: Math.random() * 0.018 + 0.012,
+                    color: Math.random() > 0.35 ? color : '#FCE8A6',
+                    size: Math.random() * 2.6 + 1
+                });
+            }
+        }
+
+        function launchMegaShow() {
+            for (let i = 0; i < 9; i++) {
+                setTimeout(() => {
+                    createFirework(
+                        Math.random() * (cw * 0.8) + cw * 0.1,
+                        Math.random() * (ch * 0.45) + 70
+                    );
+                }, i * 210);
+            }
+        }
+
+        document.addEventListener('click', (e) => {
+            if (e.target.closest('button, a, input, select, form, #wheel-canvas')) return;
+            createFirework(e.clientX, e.clientY);
+        });
+
+        setInterval(() => {
+            if (!document.hidden) {
+                createFirework(
+                    Math.random() * (cw * 0.85) + cw * 0.075,
+                    Math.random() * (ch * 0.4) + 60
+                );
+            }
+        }, 2400);
+
+        function animateFestiveCanvas() {
+            ctx.clearRect(0, 0, cw, ch);
+
+            snowflakes.forEach(s => {
+                s.wobble += s.wobbleSpeed;
+                s.x += s.vx + Math.sin(s.wobble) * 0.55;
+                s.y += s.vy;
+
+                if (s.y > ch + 10) {
+                    s.y = -10;
+                    s.x = Math.random() * cw;
+                }
+                if (s.x > cw + 10) s.x = -10;
+                if (s.x < -10) s.x = cw + 10;
+
+                ctx.save();
+                ctx.globalAlpha = s.alpha;
+                if (s.isGoldStar) {
+                    ctx.fillStyle = '#FCE8A6';
+                    ctx.shadowColor = '#D4AF37';
+                    ctx.shadowBlur = 8;
+                    ctx.beginPath();
+                    ctx.arc(s.x, s.y, s.r * 0.9, 0, Math.PI * 2);
+                    ctx.fill();
+                } else {
+                    ctx.fillStyle = '#ffffff';
+                    ctx.beginPath();
+                    ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+                ctx.restore();
+            });
+
+            santa.angle += 0.045;
+            santa.x += santa.speed;
+            santa.y = (cw < 640 ? 85 : 108) + Math.sin(santa.angle) * 18;
+
+            if (santa.x > cw + 300) {
+                santa.x = -300;
+            }
+
+            santaHitbox.style.left = `${santa.x - 85}px`;
+            santaHitbox.style.top = `${santa.y - 35}px`;
+
+            if (Math.random() > 0.35) {
+                santa.trail.push({
+                    x: santa.x - 75,
+                    y: santa.y + 16 + (Math.random() - 0.5) * 10,
+                    alpha: 1,
+                    size: Math.random() * 2.5 + 1,
+                    color: Math.random() > 0.4 ? '#F7D060' : '#ff4d6d'
+                });
+            }
+
+            if (santa.x > 80 && santa.x < cw - 80 && Math.random() < 0.009) {
+                spawnFallingGift(santa.x - 55, santa.y + 15);
+            }
+
+            for (let i = santa.trail.length - 1; i >= 0; i--) {
+                const t = santa.trail[i];
+                t.alpha -= 0.025;
+                t.y += 0.3;
+                if (t.alpha <= 0) {
+                    santa.trail.splice(i, 1);
+                    continue;
+                }
+                ctx.save();
+                ctx.globalAlpha = t.alpha;
+                ctx.fillStyle = t.color;
+                ctx.beginPath();
+                ctx.arc(t.x, t.y, t.size, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            }
+
+            drawSantaAndReindeer(santa);
+
+            for (let i = santa.gifts.length - 1; i >= 0; i--) {
+                const g = santa.gifts[i];
+                g.x += g.vx;
+                g.y += g.vy;
+                g.rot += g.vRot;
+
+                if (g.y > ch + 30) {
+                    santa.gifts.splice(i, 1);
+                    continue;
+                }
+
+                ctx.save();
+                ctx.translate(g.x, g.y);
+                ctx.rotate(g.rot);
+                ctx.fillStyle = g.color;
+                ctx.fillRect(-g.size / 2, -g.size / 2, g.size, g.size);
+                ctx.fillStyle = '#FCE8A6';
+                ctx.fillRect(-g.size / 2, -2, g.size, 4);
+                ctx.fillRect(-2, -g.size / 2, 4, g.size);
+                ctx.restore();
+            }
+
+            for (let i = fireworks.length - 1; i >= 0; i--) {
+                const fw = fireworks[i];
+                fw.y -= fw.speed;
+                ctx.beginPath();
+                ctx.arc(fw.x, fw.y, 2.5, 0, Math.PI * 2);
+                ctx.fillStyle = fw.color;
+                ctx.fill();
+
+                if (fw.y <= fw.ty) {
+                    explodeFirework(fw.x, fw.y, fw.color);
+                    fireworks.splice(i, 1);
+                }
+            }
+
+            for (let i = particles.length - 1; i >= 0; i--) {
+                const p = particles[i];
+                p.vx *= 0.96;
+                p.vy *= 0.96;
+                p.vy += 0.045;
+                p.x += p.vx;
+                p.y += p.vy;
+                p.alpha -= p.decay;
+
+                if (p.alpha <= 0) {
+                    particles.splice(i, 1);
+                    continue;
+                }
+
+                ctx.save();
+                ctx.globalAlpha = p.alpha;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fillStyle = p.color;
+                ctx.fill();
+                ctx.restore();
+            }
+
+            requestAnimationFrame(animateFestiveCanvas);
+        }
+        animateFestiveCanvas();
+
+        // ==========================================
+        // 5. 3D TILT EFFECT ON PRICING CARDS
+        // ==========================================
+        document.querySelectorAll('.tilt-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                const rotateX = ((y - centerY) / centerY) * -6;
+                const rotateY = ((x - centerX) / centerX) * 6;
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+            });
+
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+            });
+        });
+
+        // ==========================================
+        // 6. LUCKY SPIN WHEEL
+        // ==========================================
+        const wheelCanvas = document.getElementById('wheel-canvas');
+        const wCtx = wheelCanvas.getContext('2d');
+        const segments = [
+            { label: '%40 İndirim', code: 'YILBASI40', color: '#991b1b' },
+            { label: '+4 Reels Hediye', code: 'REELS2027', color: '#1e1b4b' },
+            { label: '%25 İndirim', code: 'WONDER25', color: '#854d0e' },
+            { label: 'Ücretsiz Reklam Kurulumu', code: 'ADS2027', color: '#064e3b' },
+            { label: '%50 VIP İndirim', code: 'VIP2027', color: '#7f1d1d' },
+            { label: 'Logo & Kapak Yenileme', code: 'MARKA2027', color: '#172554' }
+        ];
+
+        let currentRotation = 0;
+        let isSpinning = false;
+
+        function drawWheel() {
+            const centerX = wheelCanvas.width / 2;
+            const centerY = wheelCanvas.height / 2;
+            const radius = centerX - 6;
+            const arc = (Math.PI * 2) / segments.length;
+
+            segments.forEach((seg, i) => {
+                const angle = i * arc;
+                wCtx.beginPath();
+                wCtx.fillStyle = seg.color;
+                wCtx.moveTo(centerX, centerY);
+                wCtx.arc(centerX, centerY, radius, angle, angle + arc);
+                wCtx.lineTo(centerX, centerY);
+                wCtx.fill();
+
+                wCtx.strokeStyle = '#D4AF37';
+                wCtx.lineWidth = 2;
+                wCtx.stroke();
+
+                wCtx.save();
+                wCtx.translate(centerX, centerY);
+                wCtx.rotate(angle + arc / 2);
+                wCtx.textAlign = 'right';
+                wCtx.fillStyle = '#FFF9E6';
+                wCtx.font = 'bold 13px "Plus Jakarta Sans", sans-serif';
+                wCtx.fillText(seg.label, radius - 18, 5);
+                wCtx.restore();
+            });
+        }
+        drawWheel();
+
+        function spinWheel() {
+            if (isSpinning) return;
+            isSpinning = true;
+            const spinBtn = document.getElementById('spin-btn');
+            spinBtn.disabled = true;
+            spinBtn.classList.add('opacity-60', 'cursor-not-allowed');
+
+            const extraSpins = 5 + Math.floor(Math.random() * 4);
+            const randomDeg = Math.floor(Math.random() * 360);
+            currentRotation += (extraSpins * 360) + randomDeg;
+
+            wheelCanvas.style.transform = `rotate(${currentRotation}deg)`;
+
+            setTimeout(() => {
+                isSpinning = false;
+                const normalizedDeg = (360 - (currentRotation % 360) + 270) % 360;
+                const sliceDeg = 360 / segments.length;
+                const winningIndex = Math.floor(normalizedDeg / sliceDeg) % segments.length;
+                const won = segments[winningIndex];
+
+                document.getElementById('wheel-prize-text').innerText = won.label;
+                document.getElementById('wheel-coupon').innerText = won.code;
+                document.getElementById('wheel-result-box').classList.remove('hidden');
+
+                const couponInput = document.getElementById('coupon-input');
+                couponInput.value = `Kupon: ${won.code} (${won.label})`;
+
+                launchMegaShow();
+            }, 4600);
+        }
+
+        // ==========================================
+        // 7. FAQ ACCORDION
+        // ==========================================
+        function toggleFaq(index) {
+            const body = document.getElementById(`faq-body-${index}`);
+            const icon = document.getElementById(`faq-icon-${index}`);
+            const isHidden = body.classList.contains('hidden');
+            body.classList.toggle('hidden', !isHidden);
+            icon.textContent = isHidden ? '−' : '+';
+        }
+
+        // ==========================================
+        // 8. PACKAGE SELECTION & DIRECT INSTAGRAM SUBMIT
+        // ==========================================
+        function selectPackage(pkgName) {
+            const select = document.getElementById('package-select');
+            select.value = pkgName;
+            document.getElementById('iletisim').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        const INSTA_URL = "https://www.instagram.com/yuusufali2026?fqnt=cWg3YnM5YWhqZTF1";
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('f-name').value.trim();
+            const brand = document.getElementById('f-brand').value.trim();
+            const phone = document.getElementById('f-phone').value.trim();
+            const pkg = document.getElementById('package-select').value;
+            const noteOrCoupon = document.getElementById('coupon-input').value.trim();
+
+            const summaryMessage =
+`🎄 *2027 YILBAŞI KAMPANYA TALEBİ — WONDERFUL MEDYA*
+👤 *Ad Soyad:* ${name}
+🏷️ *Marka:* ${brand}
+📞 *Telefon:* ${phone}
+📦 *Seçilen Paket:* ${pkg}
+🎁 *Kupon / Not:* ${noteOrCoupon || 'Belirtilmedi'}`;
+
+            // Copy summary to clipboard so user can paste directly into Insta DM
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(summaryMessage).catch(() => {});
+            }
+
+            document.getElementById('form-success').classList.remove('hidden');
+            launchMegaShow();
+            triggerSantaGiftDrop();
+
+            // Direct transfer to Instagram profile (@yuusufali2026)
+            setTimeout(() => {
+                window.open(INSTA_URL, '_blank', 'noopener,noreferrer');
+            }, 450);
+
+            e.target.reset();
+        }
+    </script>
+</body>
+</html>
